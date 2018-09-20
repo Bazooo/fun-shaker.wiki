@@ -1,2 +1,2 @@
-- Shaker modules:
-  * [Add](./Shaker-Modules:-Add)
+- Shaker methods:
+  * [Add](./Shaker-Methods:-Add)
